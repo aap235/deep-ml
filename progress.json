@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:08:26.124Z",
+  "generated_at": "2026-12-06T16:11:33.795Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -26,6 +26,19 @@
       "last_pushed_at": "2026-12-06T16:08:25.918Z",
       "language": "python",
       "lines": 9
+    },
+    "intuition:score-every-movie": {
+      "kind": "intuition",
+      "id": "score-every-movie",
+      "title": "Score every movie at once",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/score-every-movie",
+      "path": "intuition/score-every-movie-score-every-movie-at-once",
+      "first_solved_at": "2026-12-06T16:11:34.368Z",
+      "last_pushed_at": "2026-12-06T16:11:34.368Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
