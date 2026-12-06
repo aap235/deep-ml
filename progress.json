@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:30:13.168Z",
+  "generated_at": "2026-12-06T17:31:11.332Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -136,7 +136,7 @@
       "url": "https://www.deep-ml.com/labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b",
       "path": "labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b-mlp-with-dropout-and-batchnorm",
       "first_solved_at": "2026-12-06T17:30:13.662Z",
-      "last_pushed_at": "2026-12-06T17:30:13.662Z",
+      "last_pushed_at": "2026-12-06T17:31:11.862Z",
       "language": "python",
       "lines": 57
     }

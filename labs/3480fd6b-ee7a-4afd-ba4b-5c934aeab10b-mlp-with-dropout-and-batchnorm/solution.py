@@ -6,7 +6,7 @@ import torch.nn as nn
 class RegularizedMLP(nn.Module):
     """MLP with BatchNorm1d and Dropout for binary classification."""
 
-    def __init__(self, input_dim: int, hidden_dim: int = 64, dropout_p: float = 0.3):
+    def __init__(self, input_dim: int, hidden_dim: int = 128, dropout_p: float = 0.3):
         super().__init__()
         # TODO: Build at least two hidden blocks:
         #   Linear -> BatchNorm1d -> ReLU (or similar) -> Dropout
@@ -38,7 +38,7 @@ class RegularizedMLP(nn.Module):
 
 
 
-def train_model(model, X_train, y_train, epochs=150, lr=1e-2):
+def train_model(model, X_train, y_train, epochs=300, lr=3e-3):
     """Train model in-place with BCEWithLogitsLoss + Adam. Return model."""
     # TODO:
     # - criterion = nn.BCEWithLogitsLoss()
