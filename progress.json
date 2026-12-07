@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:08:05.818Z",
+  "generated_at": "2026-12-07T10:10:27.825Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -235,6 +235,19 @@
       "path": "problems/0014-linear-regression-using-normal-equation",
       "first_solved_at": "2026-12-07T10:08:06.864Z",
       "last_pushed_at": "2026-12-07T10:08:06.864Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:walk-downhill": {
+      "kind": "intuition",
+      "id": "walk-downhill",
+      "title": "Walk downhill",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/walk-downhill",
+      "path": "intuition/walk-downhill-walk-downhill",
+      "first_solved_at": "2026-12-07T10:10:28.848Z",
+      "last_pushed_at": "2026-12-07T10:10:28.848Z",
       "language": "python",
       "lines": 7
     }
