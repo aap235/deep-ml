@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**25** solved · 7 problems · 1 labs · 6 math · 11 intuition
+**26** solved · 7 problems · 2 labs · 6 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,6 +25,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [MLP with Dropout and BatchNorm](https://www.deep-ml.com/labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b) | medium | 2026-12-06 | [solution](labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b-mlp-with-dropout-and-batchnorm) |
+| [Best CIFAR-10 Classifier in a Fixed Training Budget](https://www.deep-ml.com/labs/78ce204b-faea-4e2c-9b87-0338f4cd99fb) | hard | 2026-12-08 | [solution](labs/78ce204b-faea-4e2c-9b87-0338f4cd99fb-best-cifar-10-classifier-in-a-fixed-training-budget) |
 
 ## Math
 
