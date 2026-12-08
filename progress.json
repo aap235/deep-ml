@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:31:28.072Z",
+  "generated_at": "2026-12-08T11:37:47.335Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -300,6 +300,19 @@
       "last_pushed_at": "2026-12-08T11:31:31.093Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:the-billionaire": {
+      "kind": "intuition",
+      "id": "the-billionaire",
+      "title": "The billionaire",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/the-billionaire",
+      "path": "intuition/the-billionaire-the-billionaire",
+      "first_solved_at": "2026-12-08T11:37:50.404Z",
+      "last_pushed_at": "2026-12-08T11:37:50.404Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
